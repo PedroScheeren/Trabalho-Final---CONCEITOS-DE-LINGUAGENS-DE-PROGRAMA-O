@@ -1,0 +1,2 @@
+Arquivo A do teste T2.
+Duas linhas apenas.

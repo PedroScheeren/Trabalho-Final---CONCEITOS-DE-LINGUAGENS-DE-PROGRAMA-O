@@ -1,0 +1,7 @@
+ERRO [abertura] testes/entradas/inexistente.txt: nao foi possivel abrir o arquivo
+== totais ==
+  arquivos com sucesso: 0
+  arquivos com erro: 1
+  linhas: 0
+  palavras: 0
+  caracteres: 0

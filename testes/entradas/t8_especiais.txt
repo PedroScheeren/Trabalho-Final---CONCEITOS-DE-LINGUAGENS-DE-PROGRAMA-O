@@ -1,0 +1,6 @@
+Linha com CRLF
+emoji 😀 e clave 𝄞
+abc	d  e
+   
+		
+fim sem quebra

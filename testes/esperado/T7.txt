@@ -1,0 +1,7 @@
+ERRO [leitura] testes/entradas/t7_diretorio: falha durante a leitura
+== totais ==
+  arquivos com sucesso: 0
+  arquivos com erro: 1
+  linhas: 0
+  palavras: 0
+  caracteres: 0

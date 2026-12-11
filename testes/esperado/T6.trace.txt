@@ -1,0 +1,12 @@
+[trace] recurso adquirido: testes/entradas/t6_vazio.txt
+[trace] recurso liberado: testes/entradas/t6_vazio.txt
+arquivo: testes/entradas/t6_vazio.txt
+  linhas: 0
+  palavras: 0
+  caracteres: 0
+== totais ==
+  arquivos com sucesso: 1
+  arquivos com erro: 0
+  linhas: 0
+  palavras: 0
+  caracteres: 0

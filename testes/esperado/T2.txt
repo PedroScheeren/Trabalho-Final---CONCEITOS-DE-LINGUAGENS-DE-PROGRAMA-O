@@ -1,0 +1,18 @@
+arquivo: testes/entradas/t1_valido.txt
+  linhas: 5
+  palavras: 24
+  caracteres: 176
+arquivo: testes/entradas/t2_a.txt
+  linhas: 2
+  palavras: 8
+  caracteres: 41
+arquivo: testes/entradas/t2_b.txt
+  linhas: 3
+  palavras: 10
+  caracteres: 59
+== totais ==
+  arquivos com sucesso: 3
+  arquivos com erro: 0
+  linhas: 10
+  palavras: 42
+  caracteres: 276

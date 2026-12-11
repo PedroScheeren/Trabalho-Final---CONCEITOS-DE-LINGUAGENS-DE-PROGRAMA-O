@@ -1,0 +1,4 @@
+Primeira linha normal.
+Segunda linha normal.
+Aqui há um marcador #ERRO# no meio.
+Esta linha nunca deve ser lida.

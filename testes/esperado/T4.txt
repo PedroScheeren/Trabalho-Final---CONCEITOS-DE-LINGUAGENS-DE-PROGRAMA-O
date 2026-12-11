@@ -1,0 +1,7 @@
+ERRO [marcador] testes/entradas/t4_marcador.txt: sequencia #ERRO# encontrada na linha 3; processamento interrompido
+== totais ==
+  arquivos com sucesso: 0
+  arquivos com erro: 1
+  linhas: 0
+  palavras: 0
+  caracteres: 0

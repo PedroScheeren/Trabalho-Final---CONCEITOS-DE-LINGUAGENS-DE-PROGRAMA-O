@@ -1,0 +1,3 @@
+Arquivo B:
+coleta de lixo não é liberação determinística.
+fim

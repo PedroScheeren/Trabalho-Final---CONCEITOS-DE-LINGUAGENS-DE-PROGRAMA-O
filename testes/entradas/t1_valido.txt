@@ -1,0 +1,5 @@
+RAII significa Resource Acquisition Is Initialization.
+O recurso é adquirido no construtor	e liberado no destrutor.
+
+  Em Java,   usamos try-with-resources.
+Última linha sem quebra

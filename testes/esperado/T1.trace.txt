@@ -1,0 +1,12 @@
+[trace] recurso adquirido: testes/entradas/t1_valido.txt
+[trace] recurso liberado: testes/entradas/t1_valido.txt
+arquivo: testes/entradas/t1_valido.txt
+  linhas: 5
+  palavras: 24
+  caracteres: 176
+== totais ==
+  arquivos com sucesso: 1
+  arquivos com erro: 0
+  linhas: 5
+  palavras: 24
+  caracteres: 176

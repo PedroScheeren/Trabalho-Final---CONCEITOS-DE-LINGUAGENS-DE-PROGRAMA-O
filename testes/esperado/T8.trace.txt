@@ -1,0 +1,12 @@
+[trace] recurso adquirido: testes/entradas/t8_especiais.txt
+[trace] recurso liberado: testes/entradas/t8_especiais.txt
+arquivo: testes/entradas/t8_especiais.txt
+  linhas: 6
+  palavras: 16
+  caracteres: 60
+== totais ==
+  arquivos com sucesso: 1
+  arquivos com erro: 0
+  linhas: 6
+  palavras: 16
+  caracteres: 60

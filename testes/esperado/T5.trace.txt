@@ -1,0 +1,22 @@
+[trace] recurso adquirido: testes/entradas/t2_a.txt
+[trace] recurso liberado: testes/entradas/t2_a.txt
+arquivo: testes/entradas/t2_a.txt
+  linhas: 2
+  palavras: 8
+  caracteres: 41
+ERRO [abertura] testes/entradas/inexistente.txt: nao foi possivel abrir o arquivo
+[trace] recurso adquirido: testes/entradas/t4_marcador.txt
+[trace] recurso liberado: testes/entradas/t4_marcador.txt
+ERRO [marcador] testes/entradas/t4_marcador.txt: sequencia #ERRO# encontrada na linha 3; processamento interrompido
+[trace] recurso adquirido: testes/entradas/t2_b.txt
+[trace] recurso liberado: testes/entradas/t2_b.txt
+arquivo: testes/entradas/t2_b.txt
+  linhas: 3
+  palavras: 10
+  caracteres: 59
+== totais ==
+  arquivos com sucesso: 2
+  arquivos com erro: 2
+  linhas: 5
+  palavras: 18
+  caracteres: 100

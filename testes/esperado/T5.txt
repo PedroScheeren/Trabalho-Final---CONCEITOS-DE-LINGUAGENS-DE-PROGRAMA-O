@@ -1,0 +1,16 @@
+arquivo: testes/entradas/t2_a.txt
+  linhas: 2
+  palavras: 8
+  caracteres: 41
+ERRO [abertura] testes/entradas/inexistente.txt: nao foi possivel abrir o arquivo
+ERRO [marcador] testes/entradas/t4_marcador.txt: sequencia #ERRO# encontrada na linha 3; processamento interrompido
+arquivo: testes/entradas/t2_b.txt
+  linhas: 3
+  palavras: 10
+  caracteres: 59
+== totais ==
+  arquivos com sucesso: 2
+  arquivos com erro: 2
+  linhas: 5
+  palavras: 18
+  caracteres: 100
