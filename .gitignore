@@ -1,0 +1,11 @@
+# binários e saídas de teste
+cpp/contador
+cpp/contador.exe
+java/build/
+*.class
+*.o
+testes/obtido/
+
+# IDEs
+.vscode/
+.idea/

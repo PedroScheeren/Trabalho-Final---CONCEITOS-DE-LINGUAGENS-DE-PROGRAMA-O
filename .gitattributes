@@ -1,0 +1,7 @@
+# Força fim de linha LF em tudo (evita que alguém no Windows converta os
+# arquivos de teste para CRLF e mude as contagens/saídas esperadas).
+* text=auto eol=lf
+*.pdf binary
+
+# T8 testa fim de linha CRLF: o arquivo precisa ser mantido byte a byte.
+testes/entradas/t8_especiais.txt -text
